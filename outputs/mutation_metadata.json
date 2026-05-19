@@ -1,0 +1,92 @@
+[
+    {
+        "file": "sample1_missing_semicolon.c",
+        "mutation": "missing_semicolon",
+        "actual_line": 7
+    },
+    {
+        "file": "sample1_type_mismatch.c",
+        "mutation": "type_mismatch",
+        "actual_line": 6
+    },
+    {
+        "file": "sample1_undeclared_variable.c",
+        "mutation": "undeclared_variable",
+        "actual_line": 2
+    },
+    {
+        "file": "sample2_missing_semicolon.c",
+        "mutation": "missing_semicolon",
+        "actual_line": 6
+    },
+    {
+        "file": "sample2_type_mismatch.c",
+        "mutation": "type_mismatch",
+        "actual_line": 1
+    },
+    {
+        "file": "sample2_undeclared_variable.c",
+        "mutation": "undeclared_variable",
+        "actual_line": 1
+    },
+    {
+        "file": "sample3_missing_semicolon.c",
+        "mutation": "missing_semicolon",
+        "actual_line": 7
+    },
+    {
+        "file": "sample3_type_mismatch.c",
+        "mutation": "type_mismatch",
+        "actual_line": 1
+    },
+    {
+        "file": "sample3_undeclared_variable.c",
+        "mutation": "undeclared_variable",
+        "actual_line": 1
+    },
+    {
+        "file": "sample1_missing_semicolon.f90",
+        "mutation": "missing_semicolon",
+        "actual_line": 1
+    },
+    {
+        "file": "sample1_type_mismatch.f90",
+        "mutation": "type_mismatch",
+        "actual_line": 1
+    },
+    {
+        "file": "sample1_undeclared_variable.f90",
+        "mutation": "undeclared_variable",
+        "actual_line": 1
+    },
+    {
+        "file": "sample2_missing_semicolon.f90",
+        "mutation": "missing_semicolon",
+        "actual_line": 1
+    },
+    {
+        "file": "sample2_type_mismatch.f90",
+        "mutation": "type_mismatch",
+        "actual_line": 1
+    },
+    {
+        "file": "sample2_undeclared_variable.f90",
+        "mutation": "undeclared_variable",
+        "actual_line": 1
+    },
+    {
+        "file": "sample3_missing_semicolon.f90",
+        "mutation": "missing_semicolon",
+        "actual_line": 1
+    },
+    {
+        "file": "sample3_type_mismatch.f90",
+        "mutation": "type_mismatch",
+        "actual_line": 1
+    },
+    {
+        "file": "sample3_undeclared_variable.f90",
+        "mutation": "undeclared_variable",
+        "actual_line": 1
+    }
+]

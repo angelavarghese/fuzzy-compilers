@@ -1,0 +1,376 @@
+
+<html>
+<head><title>Compiler Benchmark</title></head>
+<body>
+<h1>Compiler Diagnostic Benchmark</h1>
+<table border="1">
+<tr>
+<th>Compiler</th>
+<th>File</th>
+<th>Diagnosis</th>
+<th>Location</th>
+<th>Fix-it</th>
+<th>Clarity</th>
+<th>Total</th>
+</tr>
+
+    <tr>
+        <td>clang</td>
+        <td>sample3_undeclared_variable.c</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>gcc</td>
+        <td>sample3_undeclared_variable.c</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>clang</td>
+        <td>sample2_type_mismatch.c</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>gcc</td>
+        <td>sample2_type_mismatch.c</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>clang</td>
+        <td>sample1_undeclared_variable.c</td>
+        <td>40.0</td>
+        <td>0</td>
+        <td>10</td>
+        <td>10</td>
+        <td>60.0</td>
+    </tr>
+    
+    <tr>
+        <td>gcc</td>
+        <td>sample1_undeclared_variable.c</td>
+        <td>40.0</td>
+        <td>0</td>
+        <td>20</td>
+        <td>10</td>
+        <td>70.0</td>
+    </tr>
+    
+    <tr>
+        <td>clang</td>
+        <td>sample3_type_mismatch.c</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>gcc</td>
+        <td>sample3_type_mismatch.c</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>clang</td>
+        <td>sample1_type_mismatch.c</td>
+        <td>40.0</td>
+        <td>0</td>
+        <td>10</td>
+        <td>10</td>
+        <td>60.0</td>
+    </tr>
+    
+    <tr>
+        <td>gcc</td>
+        <td>sample1_type_mismatch.c</td>
+        <td>40.0</td>
+        <td>0</td>
+        <td>10</td>
+        <td>15</td>
+        <td>65.0</td>
+    </tr>
+    
+    <tr>
+        <td>flang</td>
+        <td>sample2_undeclared_variable.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>gfortran</td>
+        <td>sample2_undeclared_variable.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>flang</td>
+        <td>sample2_missing_semicolon.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>gfortran</td>
+        <td>sample2_missing_semicolon.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>clang</td>
+        <td>sample1_missing_semicolon.c</td>
+        <td>26.67</td>
+        <td>0</td>
+        <td>10</td>
+        <td>5</td>
+        <td>41.67</td>
+    </tr>
+    
+    <tr>
+        <td>gcc</td>
+        <td>sample1_missing_semicolon.c</td>
+        <td>40.0</td>
+        <td>0</td>
+        <td>10</td>
+        <td>10</td>
+        <td>60.0</td>
+    </tr>
+    
+    <tr>
+        <td>flang</td>
+        <td>sample2_type_mismatch.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>gfortran</td>
+        <td>sample2_type_mismatch.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>flang</td>
+        <td>sample1_undeclared_variable.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>gfortran</td>
+        <td>sample1_undeclared_variable.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>clang</td>
+        <td>sample2_missing_semicolon.c</td>
+        <td>26.67</td>
+        <td>0</td>
+        <td>10</td>
+        <td>5</td>
+        <td>41.67</td>
+    </tr>
+    
+    <tr>
+        <td>gcc</td>
+        <td>sample2_missing_semicolon.c</td>
+        <td>40.0</td>
+        <td>0</td>
+        <td>10</td>
+        <td>10</td>
+        <td>60.0</td>
+    </tr>
+    
+    <tr>
+        <td>flang</td>
+        <td>sample3_undeclared_variable.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>gfortran</td>
+        <td>sample3_undeclared_variable.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>flang</td>
+        <td>sample1_type_mismatch.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>gfortran</td>
+        <td>sample1_type_mismatch.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>flang</td>
+        <td>sample1_missing_semicolon.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>gfortran</td>
+        <td>sample1_missing_semicolon.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>clang</td>
+        <td>sample2_undeclared_variable.c</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>gcc</td>
+        <td>sample2_undeclared_variable.c</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>flang</td>
+        <td>sample3_type_mismatch.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>gfortran</td>
+        <td>sample3_type_mismatch.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>clang</td>
+        <td>sample3_missing_semicolon.c</td>
+        <td>26.67</td>
+        <td>0</td>
+        <td>10</td>
+        <td>5</td>
+        <td>41.67</td>
+    </tr>
+    
+    <tr>
+        <td>gcc</td>
+        <td>sample3_missing_semicolon.c</td>
+        <td>40.0</td>
+        <td>0</td>
+        <td>10</td>
+        <td>10</td>
+        <td>60.0</td>
+    </tr>
+    
+    <tr>
+        <td>flang</td>
+        <td>sample3_missing_semicolon.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    
+    <tr>
+        <td>gfortran</td>
+        <td>sample3_missing_semicolon.f90</td>
+        <td>0.0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0.0</td>
+    </tr>
+    </table></body></html>

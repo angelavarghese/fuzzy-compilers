@@ -1,0 +1,326 @@
+[
+    {
+        "compiler": "clang",
+        "file": "sample3_undeclared_variable.c",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "gcc",
+        "file": "sample3_undeclared_variable.c",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "clang",
+        "file": "sample2_type_mismatch.c",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "gcc",
+        "file": "sample2_type_mismatch.c",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "clang",
+        "file": "sample1_undeclared_variable.c",
+        "diagnosis": 40.0,
+        "location": 0,
+        "fixit": 10,
+        "clarity": 10,
+        "total": 60.0
+    },
+    {
+        "compiler": "gcc",
+        "file": "sample1_undeclared_variable.c",
+        "diagnosis": 40.0,
+        "location": 0,
+        "fixit": 20,
+        "clarity": 10,
+        "total": 70.0
+    },
+    {
+        "compiler": "clang",
+        "file": "sample3_type_mismatch.c",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "gcc",
+        "file": "sample3_type_mismatch.c",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "clang",
+        "file": "sample1_type_mismatch.c",
+        "diagnosis": 40.0,
+        "location": 0,
+        "fixit": 10,
+        "clarity": 10,
+        "total": 60.0
+    },
+    {
+        "compiler": "gcc",
+        "file": "sample1_type_mismatch.c",
+        "diagnosis": 40.0,
+        "location": 0,
+        "fixit": 10,
+        "clarity": 15,
+        "total": 65.0
+    },
+    {
+        "compiler": "flang",
+        "file": "sample2_undeclared_variable.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "gfortran",
+        "file": "sample2_undeclared_variable.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "flang",
+        "file": "sample2_missing_semicolon.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "gfortran",
+        "file": "sample2_missing_semicolon.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "clang",
+        "file": "sample1_missing_semicolon.c",
+        "diagnosis": 26.67,
+        "location": 0,
+        "fixit": 10,
+        "clarity": 5,
+        "total": 41.67
+    },
+    {
+        "compiler": "gcc",
+        "file": "sample1_missing_semicolon.c",
+        "diagnosis": 40.0,
+        "location": 0,
+        "fixit": 10,
+        "clarity": 10,
+        "total": 60.0
+    },
+    {
+        "compiler": "flang",
+        "file": "sample2_type_mismatch.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "gfortran",
+        "file": "sample2_type_mismatch.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "flang",
+        "file": "sample1_undeclared_variable.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "gfortran",
+        "file": "sample1_undeclared_variable.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "clang",
+        "file": "sample2_missing_semicolon.c",
+        "diagnosis": 26.67,
+        "location": 0,
+        "fixit": 10,
+        "clarity": 5,
+        "total": 41.67
+    },
+    {
+        "compiler": "gcc",
+        "file": "sample2_missing_semicolon.c",
+        "diagnosis": 40.0,
+        "location": 0,
+        "fixit": 10,
+        "clarity": 10,
+        "total": 60.0
+    },
+    {
+        "compiler": "flang",
+        "file": "sample3_undeclared_variable.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "gfortran",
+        "file": "sample3_undeclared_variable.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "flang",
+        "file": "sample1_type_mismatch.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "gfortran",
+        "file": "sample1_type_mismatch.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "flang",
+        "file": "sample1_missing_semicolon.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "gfortran",
+        "file": "sample1_missing_semicolon.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "clang",
+        "file": "sample2_undeclared_variable.c",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "gcc",
+        "file": "sample2_undeclared_variable.c",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "flang",
+        "file": "sample3_type_mismatch.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "gfortran",
+        "file": "sample3_type_mismatch.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "clang",
+        "file": "sample3_missing_semicolon.c",
+        "diagnosis": 26.67,
+        "location": 0,
+        "fixit": 10,
+        "clarity": 5,
+        "total": 41.67
+    },
+    {
+        "compiler": "gcc",
+        "file": "sample3_missing_semicolon.c",
+        "diagnosis": 40.0,
+        "location": 0,
+        "fixit": 10,
+        "clarity": 10,
+        "total": 60.0
+    },
+    {
+        "compiler": "flang",
+        "file": "sample3_missing_semicolon.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    },
+    {
+        "compiler": "gfortran",
+        "file": "sample3_missing_semicolon.f90",
+        "diagnosis": 0.0,
+        "location": 0,
+        "fixit": 0,
+        "clarity": 0,
+        "total": 0.0
+    }
+]

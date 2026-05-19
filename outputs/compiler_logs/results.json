@@ -1,0 +1,362 @@
+[
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample3_undeclared_variable.c",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample3_undeclared_variable.c",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample2_type_mismatch.c",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample2_type_mismatch.c",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample1_undeclared_variable.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample1_undeclared_variable.c:2:16: error: use of undeclared identifier 'c'\n    2 |     return a + c;\n      |                ^\n1 error generated.\n"
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample1_undeclared_variable.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample1_undeclared_variable.c: In function \u2018add\u2019:\ntestcases/mutated/sample1_undeclared_variable.c:2:16: error: \u2018c\u2019 undeclared (first use in this function)\n    2 |     return a + c;\n      |                ^\ntestcases/mutated/sample1_undeclared_variable.c:2:16: note: each undeclared identifier is reported only once for each function it appears in\n"
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample1_missing_brace.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample1_missing_brace.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample3_missing_brace.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample3_missing_brace.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample3_type_mismatch.c",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample3_type_mismatch.c",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample2_wrong_arguments.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample2_wrong_arguments.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample1_type_mismatch.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample1_type_mismatch.c:6:9: error: incompatible pointer to integer conversion initializing 'int' with an expression of type 'char[6]' [-Wint-conversion]\n    6 |     int x = \"hello\";\n      |         ^   ~~~~~~~\n1 error generated.\n"
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample1_type_mismatch.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample1_type_mismatch.c: In function \u2018main\u2019:\ntestcases/mutated/sample1_type_mismatch.c:6:13: error: initialization of \u2018int\u2019 from \u2018char *\u2019 makes integer from pointer without a cast [-Wint-conversion]\n    6 |     int x = \"hello\";\n      |             ^~~~~~~\n"
+    },
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample1_wrong_arguments.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample1_wrong_arguments.c:6:18: error: too few arguments to function call, expected 2, have 1\n    6 |     int x = add(2);\n      |             ~~~  ^\ntestcases/mutated/sample1_wrong_arguments.c:1:5: note: 'add' declared here\n    1 | int add(int a, int b) {\n      |     ^   ~~~~~~~~~~~~\n1 error generated.\n"
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample1_wrong_arguments.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample1_wrong_arguments.c: In function \u2018main\u2019:\ntestcases/mutated/sample1_wrong_arguments.c:6:13: error: too few arguments to function \u2018add\u2019; expected 2, have 1\n    6 |     int x = add(2);\n      |             ^~~\ntestcases/mutated/sample1_wrong_arguments.c:1:5: note: declared here\n    1 | int add(int a, int b) {\n      |     ^~~\n"
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample3_wrong_arguments.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample3_wrong_arguments.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample1_wrong_arguments.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample1_wrong_arguments.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample2_missing_brace.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample2_missing_brace.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample2_undeclared_variable.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample2_undeclared_variable.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample2_wrong_arguments.c",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample2_wrong_arguments.c",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample2_missing_semicolon.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample2_missing_semicolon.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample1_missing_semicolon.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample1_missing_semicolon.c:7:13: error: expected ';' after return statement\n    7 |     return 0\n      |             ^\n      |             ;\n1 error generated.\n"
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample1_missing_semicolon.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample1_missing_semicolon.c: In function \u2018main\u2019:\ntestcases/mutated/sample1_missing_semicolon.c:7:13: error: expected \u2018;\u2019 before \u2018}\u2019 token\n    7 |     return 0\n      |             ^\n      |             ;\n    8 | }\n      | ~            \n"
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample2_type_mismatch.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample2_type_mismatch.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample1_undeclared_variable.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample1_undeclared_variable.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample2_missing_semicolon.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample2_missing_semicolon.c:6:13: error: expected ';' after return statement\n    6 |     return 0\n      |             ^\n      |             ;\n1 error generated.\n"
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample2_missing_semicolon.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample2_missing_semicolon.c: In function \u2018main\u2019:\ntestcases/mutated/sample2_missing_semicolon.c:6:13: error: expected \u2018;\u2019 before \u2018}\u2019 token\n    6 |     return 0\n      |             ^\n      |             ;\n    7 | }\n      | ~            \n"
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample3_undeclared_variable.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample3_undeclared_variable.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample1_type_mismatch.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample1_type_mismatch.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample1_missing_semicolon.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample1_missing_semicolon.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample2_undeclared_variable.c",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample2_undeclared_variable.c",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample2_missing_brace.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample2_missing_brace.c:3:11: error: expected ';' after top level declarator\n    3 | int main() \n      |           ^\n      |           ;\ntestcases/mutated/sample2_missing_brace.c:5:12: error: expected parameter declarator\n    5 |     printf(\"%d\\n\", x);\n      |            ^\ntestcases/mutated/sample2_missing_brace.c:5:12: error: expected ')'\ntestcases/mutated/sample2_missing_brace.c:5:11: note: to match this '('\n    5 |     printf(\"%d\\n\", x);\n      |           ^\ntestcases/mutated/sample2_missing_brace.c:5:5: error: type specifier missing, defaults to 'int'; ISO C99 and later do not support implicit int [-Wimplicit-int]\n    5 |     printf(\"%d\\n\", x);\n      |     ^\n      |     int\ntestcases/mutated/sample2_missing_brace.c:5:5: warning: a function declaration without a prototype is deprecated in all versions of C and is treated as a zero-parameter prototype in C23, conflicting with a previous declaration [-Wdeprecated-non-prototype]\ntestcases/mutated/sample2_missing_brace.c:5:5: error: conflicting types for 'printf'\n/usr/include/stdio.h:370:12: note: previous declaration is here\n  370 | extern int printf (const char *__restrict __format, ...);\n      |            ^\ntestcases/mutated/sample2_missing_brace.c:6:5: error: expected identifier or '('\n    6 |     return 0;\n      |     ^\ntestcases/mutated/sample2_missing_brace.c:7:1: error: extraneous closing brace ('}')\n    7 | }\n      | ^\n1 warning and 7 errors generated.\n"
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample2_missing_brace.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample2_missing_brace.c: In function \u2018main\u2019:\ntestcases/mutated/sample2_missing_brace.c:4:5: error: parameter \u2018x\u2019 is initialized\n    4 |     int x = 5;\n      |     ^~~\ntestcases/mutated/sample2_missing_brace.c:5:5: error: expected declaration specifiers before \u2018printf\u2019\n    5 |     printf(\"%d\\n\", x);\n      |     ^~~~~~\ntestcases/mutated/sample2_missing_brace.c:6:5: error: expected declaration specifiers before \u2018return\u2019\n    6 |     return 0;\n      |     ^~~~~~\ntestcases/mutated/sample2_missing_brace.c:7:1: error: expected declaration specifiers before \u2018}\u2019 token\n    7 | }\n      | ^\ntestcases/mutated/sample2_missing_brace.c:3:5: error: old-style parameter declarations in prototyped function definition\n    3 | int main()\n      |     ^~~~\ntestcases/mutated/sample2_missing_brace.c:8: error: expected \u2018{\u2019 at end of input\n"
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample3_type_mismatch.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample3_type_mismatch.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample1_missing_brace.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample1_missing_brace.c:2:5: error: expected function body after function declarator\n    2 |     return a + b;\n      |     ^\ntestcases/mutated/sample1_missing_brace.c:3:1: error: extraneous closing brace ('}')\n    3 | }\n      | ^\ntestcases/mutated/sample1_missing_brace.c:6:13: error: call to undeclared function 'add'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n    6 |     int x = add(2, 3);\n      |             ^\n3 errors generated.\n"
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample1_missing_brace.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample1_missing_brace.c: In function \u2018add\u2019:\ntestcases/mutated/sample1_missing_brace.c:2:5: error: expected declaration specifiers before \u2018return\u2019\n    2 |     return a + b;\n      |     ^~~~~~\ntestcases/mutated/sample1_missing_brace.c:3:1: error: expected declaration specifiers before \u2018}\u2019 token\n    3 | }\n      | ^\ntestcases/mutated/sample1_missing_brace.c:5:12: error: expected \u2018=\u2019, \u2018,\u2019, \u2018;\u2019, \u2018asm\u2019 or \u2018__attribute__\u2019 before \u2018{\u2019 token\n    5 | int main() {\n      |            ^\ntestcases/mutated/sample1_missing_brace.c:9: error: expected \u2018{\u2019 at end of input\n"
+    },
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample3_missing_semicolon.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample3_missing_semicolon.c:7:13: error: expected ';' after return statement\n    7 |     return 0\n      |             ^\n      |             ;\n1 error generated.\n"
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample3_missing_semicolon.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample3_missing_semicolon.c: In function \u2018main\u2019:\ntestcases/mutated/sample3_missing_semicolon.c:7:13: error: expected \u2018;\u2019 before \u2018}\u2019 token\n    7 |     return 0\n      |             ^\n      |             ;\n    8 | }\n      | ~            \n"
+    },
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample3_wrong_arguments.c",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample3_wrong_arguments.c",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "clang",
+        "file": "testcases/mutated/sample3_missing_brace.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample3_missing_brace.c:2:5: error: expected function body after function declarator\n    2 |     return n * n;\n      |     ^\ntestcases/mutated/sample3_missing_brace.c:3:1: error: extraneous closing brace ('}')\n    3 | }\n      | ^\ntestcases/mutated/sample3_missing_brace.c:6:13: error: call to undeclared function 'square'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n    6 |     int y = square(4);\n      |             ^\n3 errors generated.\n"
+    },
+    {
+        "compiler": "gcc",
+        "file": "testcases/mutated/sample3_missing_brace.c",
+        "returncode": 1,
+        "stderr": "testcases/mutated/sample3_missing_brace.c: In function \u2018square\u2019:\ntestcases/mutated/sample3_missing_brace.c:2:5: error: expected declaration specifiers before \u2018return\u2019\n    2 |     return n * n;\n      |     ^~~~~~\ntestcases/mutated/sample3_missing_brace.c:3:1: error: expected declaration specifiers before \u2018}\u2019 token\n    3 | }\n      | ^\ntestcases/mutated/sample3_missing_brace.c:5:12: error: expected \u2018=\u2019, \u2018,\u2019, \u2018;\u2019, \u2018asm\u2019 or \u2018__attribute__\u2019 before \u2018{\u2019 token\n    5 | int main() {\n      |            ^\ntestcases/mutated/sample3_missing_brace.c:9: error: expected \u2018{\u2019 at end of input\n"
+    },
+    {
+        "compiler": "flang",
+        "file": "testcases/mutated/sample3_missing_semicolon.f90",
+        "returncode": 0,
+        "stderr": ""
+    },
+    {
+        "compiler": "gfortran",
+        "file": "testcases/mutated/sample3_missing_semicolon.f90",
+        "returncode": 0,
+        "stderr": ""
+    }
+]
